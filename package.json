@@ -1,1 +1,14 @@
-{"name":"baryonex","version":"1.0.0","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"express":"^4.21.2"}}
+{
+  "name": "baryonex-real-ar",
+  "version": "1.0.0",
+  "description": "خدمة ويب عربية لربط الأجهزة بموافقة أصحابها وإدارة جلسات الدعم",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "pg": "^8.13.1",
+    "socket.io": "^4.8.1"
+  }
+}

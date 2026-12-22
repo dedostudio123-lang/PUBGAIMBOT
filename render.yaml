@@ -1,8 +1,22 @@
 services:
   - type: web
-    name: baryonex-dashboard
+    name: baryonex-ar
     runtime: node
     plan: free
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: baryonex-db
+          property: connectionString
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASSWORD
+        sync: false
+databases:
+  - name: baryonex-db
+    plan: free
