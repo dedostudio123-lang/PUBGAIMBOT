@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: baryonex-dashboard
-    runtime: node
-    plan: free
-    buildCommand: npm install
-    startCommand: npm start
-    healthCheckPath: /api/health
