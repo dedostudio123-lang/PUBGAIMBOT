@@ -1,11 +1,29 @@
-# BARYONEX Cyber Dashboard
-Neon-green tactical/PUBG-inspired dashboard starter with HTML/CSS/JS frontend and Node/Express backend.
+# مشروع BARYONEX — لوحة دعم الأجهزة
 
-## Run locally
-Install Node.js 18+, then run `npm install` and `npm start`. Visit http://localhost:10000.
+لوحة تحكّم عربية بتصميم أخضر مستوحى من أجواء PUBG، مع واجهة HTML وCSS وJavaScript وخادم Node.js وExpress.
 
-## Render deployment
-Push this folder to GitHub. In Render create a Web Service connected to the repo. Build: `npm install`; Start: `npm start`. Or use the included render.yaml.
+## تشغيل المشروع على جهازك
+1. ثبّت Node.js إصدار 18 أو أحدث.
+2. افتح مجلد المشروع في الطرفية.
+3. نفّذ الأمر `npm install` لتثبيت الحزم.
+4. نفّذ الأمر `npm start` لتشغيل الخادم.
+5. افتح المتصفح على `http://localhost:10000`.
 
-## Scope & safety
-Device rows and pairing are demo data only. This website does not secretly access or control phones. Real remote-support sessions require a supported client on the device, explicit owner consent, and Android permissions granted locally. Use authentication, encrypted connections, visible session indicators, and revocable access.
+## نشر المشروع على Render
+1. ارفع مجلد المشروع إلى مستودع GitHub.
+2. في Render اختر إنشاء خدمة ويب جديدة واربطها بالمستودع.
+3. أمر البناء: `npm install`
+4. أمر التشغيل: `npm start`
+5. مسار فحص صحة الخدمة: `/api/health`
+ويمكن استعمال ملف `render.yaml` الموجود في المشروع.
+
+## ملاحظة مهمة حول ربط الأجهزة
+الأجهزة ورمز الربط الموجودان في هذه النسخة بيانات تجريبية فقط. الموقع وحده لا يستطيع الوصول إلى الهاتف أو التحكّم فيه سرًا. الدعم الحقيقي عن بُعد يتطلب تطبيقًا متوافقًا على الجهاز، وموافقة واضحة من مالكه، ومنح أذونات أندرويد من الهاتف نفسه. يُنصح باستخدام تسجيل دخول، واتصال مشفّر، ومؤشر واضح للجلسة، وإمكانية إلغاء الوصول.
+
+## ملفات المشروع
+- `public/index.html` واجهة لوحة التحكّم العربية.
+- `public/style.css` التصميم والألوان والتنسيق.
+- `public/app.js` تفاعلات الواجهة وعرض الأجهزة.
+- `server.js` خادم الويب ونقاط API التجريبية.
+- `package.json` إعدادات المشروع والحزم.
+- `render.yaml` إعداد النشر على Render.
